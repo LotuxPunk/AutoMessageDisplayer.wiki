@@ -1,2 +1,2 @@
 Welcome to the SimpleAutoMessage wiki!
-Permissions page
+* [Permissions](https://github.com/LotuxPunk/SimpleAutoMessage/wiki/Permissions)
