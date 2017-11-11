@@ -1,5 +1,2 @@
-`simpleautomessage.*`
-Give all perms
-
-`simpleautomessage.settime`
-Give perm to execute /samtime
+*`simpleautomessage.*` Give all perms
+*`simpleautomessage.settime` Give perm to execute /samtime
