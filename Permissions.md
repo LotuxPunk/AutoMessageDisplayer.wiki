@@ -1,3 +1,3 @@
-* `simpleautomessage.*` Give all perms
-* `simpleautomessage.settime` Give perm to execute `/samtime`
-* `simpleautomessage.setrandom`Give perm to execute `/samrandom`
+* `automessagedisplayer.*` Give all perms
+* `automessagedisplayer.settime` Give perm to execute `/samtime`
+* `automessagedisplayer.setrandom`Give perm to execute `/samrandom`
