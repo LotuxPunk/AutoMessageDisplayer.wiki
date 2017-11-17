@@ -1,14 +1,12 @@
-`#Time between 2 messages (minutes)
-Time: 15
-#Auto-Messages !
-Enable: true
+`#Time between 2 messages (minutes)`
+`Time: 15`
+`#Auto-Messages !`
+`Enable: true`
 
-#Broadcast randomly your messages
-Random enabled: false
+`#Broadcast randomly your messages`
+`Random enabled: false`
 
-Messages:
-  - "A simple string"
-  - "Another string"
-  - "Don't forget to support/rate LotuxPunk on Curse/Bukkit website !"
-
-`
+`Messages:`
+  `- "A simple string"`
+  `- "Another string"`
+  `- "Don't forget to support/rate LotuxPunk on Curse/Bukkit website !"`
