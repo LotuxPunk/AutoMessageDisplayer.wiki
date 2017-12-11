@@ -2,3 +2,4 @@
 * `/amdrandom [true/false]` to set random (or not 😂 )
 * `/amdlist` to show list of messages
 * `/amdshow [number]` to broadcast a message manually
+* `/amdadd [message]` to add a message
