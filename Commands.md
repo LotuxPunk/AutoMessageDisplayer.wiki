@@ -3,3 +3,4 @@
 * `/amdlist` to show list of messages
 * `/amdshow [number]` to broadcast a message manually
 * `/amdadd [message]` to add a message
+* `/amddel [# of message]` to delete a message
